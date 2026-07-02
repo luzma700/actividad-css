@@ -1,0 +1,236 @@
+/* ============================================
+   2. Aplicar estilos base: tipografía, colores y espaciado
+   ============================================ */
+
+/* Selector de etiqueta (body) - Herencia de tipografía */
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.6;
+}
+
+/* Selector de etiqueta para enlaces */
+a {
+    text-decoration: none;
+}
+
+/* ============================================
+   3. Usar selectores claros (clases) y evitar estilos inline
+   ============================================ */
+
+/* --- Contenedor general (Box model: margin, padding) --- */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;          /* Centrado horizontal */
+    padding: 0 20px;
+}
+
+/* --- HOME (header) --- */
+.home {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Jerarquía tipográfica */
+.titulo-principal {
+    font-size: 3rem;         /* Tamaño grande */
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.texto-destacado {
+    font-size: 1.25rem;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* --- Botón con box model completo --- */
+.boton {
+    display: inline-block;
+    padding: 12px 30px;      /* Relleno interno */
+    border-radius: 50px;     /* Borde redondeado */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.boton-primario {
+    background-color: white;
+    color: #0d6efd;
+    border: 2px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.boton-primario:hover {
+    background-color: transparent;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* --- SECCIÓN DE CONTENIDO --- */
+.seccion-contenido {
+    padding: 40px 0 60px;
+}
+
+.titulo-seccion {
+    font-size: 2.2rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0d6efd;
+    position: relative;
+}
+
+/* Línea decorativa debajo del título (pseudo-elemento) */
+.titulo-seccion::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #6610f2;
+    margin: 10px auto 0;
+    border-radius: 4px;
+}
+
+/* --- 5. Definir un layout simple (flex) --- */
+.grid-servicios {
+    display: flex;           /* Flexbox */
+    gap: 30px;               /* Espaciado entre tarjetas */
+    flex-wrap: wrap;         /* Para que bajen en móvil */
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+/* --- Tarjetas (box model completo) --- */
+.tarjeta {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 25px;      /* Relleno interno */
+    flex: 1 1 280px;         /* Crece, se encoge, base 280px */
+    max-width: 350px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 48px rgba(13, 110, 253, 0.12);
+    border-color: #0d6efd;
+}
+
+/* Jerarquía dentro de la tarjeta */
+.tarjeta-titulo {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #212529;
+}
+
+.tarjeta-descripcion {
+    font-size: 1rem;
+    color: #495057;
+    margin-bottom: 20px;
+}
+
+/* Etiqueta "Popular" (flotante, con box model) */
+.etiqueta {
+    display: inline-block;
+    background: #0d6efd;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+/* --- Bloque adicional (box model: margin, padding, border) --- */
+.bloque-adicional {
+    background: white;
+    border-radius: 16px;
+    padding: 35px 40px;
+    margin-top: 30px;
+    border-left: 6px solid #6610f2;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.subtitulo-bloque {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #0d6efd;
+}
+
+.texto-bloque {
+    font-size: 1.05rem;
+    color: #343a40;
+    margin-bottom: 0;
+}
+
+.texto-bloque strong {
+    color: #0d6efd;
+}
+
+/* --- PIE DE PÁGINA --- */
+.pie-pagina {
+    background: #212529;
+    color: #adb5bd;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 30px;
+    border-top: 4px solid #0d6efd;
+}
+
+.pie-pagina p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   6. Validar visualmente en navegador y ajustar con DevTools
+   ============================================ */
+
+/* --- Responsive básico (mobile first) --- */
+@media (max-width: 768px) {
+    .titulo-principal {
+        font-size: 2.2rem;
+    }
+
+    .home {
+        padding: 50px 0;
+    }
+
+    .grid-servicios {
+        gap: 20px;
+    }
+
+    .tarjeta {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .bloque-adicional {
+        padding: 25px;
+    }
+}

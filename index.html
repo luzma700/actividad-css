@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página - Actividad CSS</title>
+    <!-- 1. Vincular correctamente styles.css desde el HTML -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ==================== HOME ==================== -->
+    <header class="home">
+        <div class="contenedor">
+            <h1 class="titulo-principal">Bienvenido a mi Sitio</h1>
+            <p class="texto-destacado">Explora el poder de CSS con un diseño limpio y moderno.</p>
+            <a href="#contenido" class="boton boton-primario">Ver contenido</a>
+        </div>
+    </header>
+
+    <!-- ==================== SECCIÓN DE CONTENIDO ==================== -->
+    <section id="contenido" class="seccion-contenido">
+        <div class="contenedor">
+
+            <h2 class="titulo-seccion">Nuestros Servicios</h2>
+
+            <!-- Layout con Flexbox -->
+            <div class="grid-servicios">
+                <!-- Tarjeta 1 -->
+                <article class="tarjeta">
+                    <h3 class="tarjeta-titulo">Diseño Web</h3>
+                    <p class="tarjeta-descripcion">Creación de sitios web responsivos y atractivos utilizando HTML, CSS y JavaScript.</p>
+                    <span class="etiqueta">Popular</span>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="tarjeta">
+                    <h3 class="tarjeta-titulo">Desarrollo Backend</h3>
+                    <p class="tarjeta-descripcion">APIs robustas y bases de datos optimizadas con tecnologías como Node.js y Python.</p>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="tarjeta">
+                    <h3 class="tarjeta-titulo">Consultoría UX</h3>
+                    <p class="tarjeta-descripcion">Mejoramos la experiencia de usuario para aumentar la satisfacción y conversión.</p>
+                </article>
+            </div>
+
+            <!-- Bloque adicional con box model y jerarquía -->
+            <div class="bloque-adicional">
+                <h3 class="subtitulo-bloque">¿Por qué elegirnos?</h3>
+                <p class="texto-bloque">Contamos con un equipo de profesionales apasionados por la tecnología y el diseño. Nuestro enfoque está centrado en <strong>resultados medibles</strong> y <strong>experiencias memorables</strong>.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>&copy; 2025 Mi Sitio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
